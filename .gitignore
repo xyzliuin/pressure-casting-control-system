@@ -1,0 +1,32 @@
+# Delphi 编译与 IDE 生成物
+*.dcu
+*.ddp
+*.exe
+*.dll
+*.ocx
+*.obj
+*.o
+*.map
+*.cfg
+*.dsk
+*.bak
+*.~*
+*.dproj.local
+*.identcache
+*.stat
+*.tmp
+*.log
+
+# 编译输出目录
+Win32/
+Win64/
+__history/
+__recovery/
+Debug/
+Release/
+
+# 第三方组件、示例与文档（体积大且可能涉及第三方许可证）
+插件/
+demo/
+doc/
+Data/
